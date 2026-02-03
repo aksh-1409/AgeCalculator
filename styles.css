@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.parent{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f4f4;
+}
+
+.parent h1{
+    margin: 30px;
+    font-weight: bold;
+    color: blueviolet;
+}
+#container{
+    height: max-content;
+    padding: 20px 30px;
+    border-radius: 20px;
+    background: aliceblue;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+form{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.input{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 100px;
+}
+
+.input input{
+    margin-left: 10px;
+    padding: 10px;
+}
+
+
+#submit{
+    flex-basis: 100%;
+    margin-top: 100px;
+    text-align: center;
+}
+
+button{
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
